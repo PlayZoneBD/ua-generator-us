@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect rx="18" width="120" height="120" fill="#06b6d4"/>
+  <g transform="translate(18 18)">
+    <circle cx="30" cy="30" r="22" fill="#fff" />
+    <path d="M18 36c6-6 24-6 30 0" stroke="#06b6d4" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="60" y="72" font-size="14" fill="#064e3b" font-family="Arial">UA</text>
+  </g>
+</svg>
